@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-11-30T09:05:00+00:00",
+  "generated_at": "2026-12-01T16:40:08+00:00",
   "since": "2026-01-01",
   "classifier": "rules+semantic",
-  "raw_records": 1266825,
+  "raw_records": 1286751,
   "raw_by_source": {
-    "gdelt": 45205,
-    "gnews": 3224,
-    "google_news_rss": 184598,
-    "newsapi": 657,
-    "newsdata": 3959,
-    "outlet_rss": 1022582,
-    "outlet_scrape": 6600
+    "gdelt": 46009,
+    "gnews": 3278,
+    "google_news_rss": 188067,
+    "newsapi": 665,
+    "newsdata": 4019,
+    "outlet_rss": 1038013,
+    "outlet_scrape": 6700
   },
-  "events": 2213,
-  "articles_kept": 4556,
-  "rejected": 54761,
+  "events": 2232,
+  "articles_kept": 4603,
+  "rejected": 56155,
   "events_by_state": {
-    "IN-TG": 389,
-    "IN-GJ": 224,
-    "IN-MH": 352,
-    "IN-TN": 236,
-    "IN-CENTRAL": 158,
-    "IN-KA": 459,
-    "IN-DL": 395
+    "IN-GJ": 225,
+    "IN-KA": 466,
+    "IN-CENTRAL": 160,
+    "IN-TG": 391,
+    "IN-DL": 398,
+    "IN-MH": 355,
+    "IN-TN": 237
   },
   "events_by_category": {
-    "statement_intent": 248,
-    "policy_mission": 188,
-    "governance_deployment": 717,
-    "institution": 219,
-    "regulation_ethics": 201,
-    "budget_funding": 399,
-    "procurement": 53,
-    "partnership": 188
+    "budget_funding": 405,
+    "institution": 220,
+    "governance_deployment": 722,
+    "partnership": 191,
+    "policy_mission": 189,
+    "statement_intent": 250,
+    "regulation_ethics": 202,
+    "procurement": 53
   },
   "articles_by_classifier": {
-    "rules+semantic": 4214,
-    "semantic": 342
+    "rules+semantic": 4255,
+    "semantic": 348
   },
   "rejected_by_reason": {
-    "excluded_topic": 1016,
-    "before_2026-01-01": 419,
-    "not_ai": 43435,
-    "no_gov_signal": 5092,
-    "no_state": 3981,
-    "non_focus_state": 393,
-    "semantic_low": 425
+    "excluded_topic": 1043,
+    "before_2026-01-01": 438,
+    "not_ai": 44627,
+    "no_gov_signal": 5177,
+    "no_state": 4038,
+    "non_focus_state": 403,
+    "semantic_low": 429
   },
   "events_date_unknown": 0,
-  "events_url_unresolved": 1495
+  "events_url_unresolved": 1505
 }
