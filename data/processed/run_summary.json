@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-08T11:23:46+00:00",
+  "generated_at": "2026-12-09T12:04:03+00:00",
   "since": "2026-01-01",
   "classifier": "rules+semantic",
-  "raw_records": 1402128,
+  "raw_records": 1421171,
   "raw_by_source": {
-    "gdelt": 48329,
-    "gnews": 3604,
-    "google_news_rss": 207204,
-    "newsapi": 713,
-    "newsdata": 4379,
-    "outlet_rss": 1130599,
-    "outlet_scrape": 7300
+    "gdelt": 48931,
+    "gnews": 3663,
+    "google_news_rss": 209985,
+    "newsapi": 723,
+    "newsdata": 4439,
+    "outlet_rss": 1146030,
+    "outlet_scrape": 7400
   },
-  "events": 2345,
-  "articles_kept": 4901,
-  "rejected": 61758,
+  "events": 2357,
+  "articles_kept": 4937,
+  "rejected": 62523,
   "events_by_state": {
-    "IN-MH": 379,
-    "IN-TG": 415,
-    "IN-TN": 246,
-    "IN-CENTRAL": 169,
-    "IN-KA": 481,
-    "IN-GJ": 236,
-    "IN-DL": 419
+    "IN-DL": 417,
+    "IN-TN": 249,
+    "IN-KA": 484,
+    "IN-GJ": 240,
+    "IN-MH": 380,
+    "IN-TG": 418,
+    "IN-CENTRAL": 169
   },
   "events_by_category": {
-    "governance_deployment": 745,
-    "partnership": 205,
-    "budget_funding": 431,
-    "policy_mission": 199,
-    "institution": 234,
+    "policy_mission": 200,
+    "statement_intent": 267,
+    "governance_deployment": 749,
+    "budget_funding": 432,
+    "institution": 235,
+    "partnership": 209,
     "regulation_ethics": 212,
-    "statement_intent": 266,
     "procurement": 53
   },
   "articles_by_classifier": {
-    "rules+semantic": 4540,
-    "semantic": 361
+    "rules+semantic": 4572,
+    "semantic": 365
   },
   "rejected_by_reason": {
-    "excluded_topic": 1163,
+    "excluded_topic": 1175,
     "before_2026-01-01": 439,
-    "not_ai": 49368,
-    "no_gov_signal": 5548,
-    "no_state": 4374,
+    "not_ai": 49993,
+    "no_gov_signal": 5612,
+    "no_state": 4436,
     "non_focus_state": 423,
-    "semantic_low": 443
+    "semantic_low": 445
   },
   "events_date_unknown": 0,
-  "events_url_unresolved": 1571
+  "events_url_unresolved": 1578
 }
