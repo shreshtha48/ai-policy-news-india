@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-13T13:58:07+00:00",
+  "generated_at": "2026-12-14T14:54:35+00:00",
   "since": "2026-01-01",
   "classifier": "rules+semantic",
-  "raw_records": 1497185,
+  "raw_records": 1516401,
   "raw_by_source": {
-    "gdelt": 50839,
-    "gnews": 3899,
-    "google_news_rss": 221443,
-    "newsapi": 771,
-    "newsdata": 4679,
-    "outlet_rss": 1207754,
-    "outlet_scrape": 7800
+    "gdelt": 51530,
+    "gnews": 3958,
+    "google_news_rss": 224305,
+    "newsapi": 784,
+    "newsdata": 4739,
+    "outlet_rss": 1223185,
+    "outlet_scrape": 7900
   },
-  "events": 2403,
-  "articles_kept": 5048,
-  "rejected": 65152,
+  "events": 2421,
+  "articles_kept": 5094,
+  "rejected": 65835,
   "events_by_state": {
-    "IN-GJ": 243,
-    "IN-MH": 389,
-    "IN-DL": 427,
-    "IN-TN": 256,
-    "IN-CENTRAL": 171,
+    "IN-TN": 258,
+    "IN-CENTRAL": 173,
     "IN-KA": 496,
-    "IN-TG": 421
+    "IN-DL": 432,
+    "IN-MH": 394,
+    "IN-TG": 425,
+    "IN-GJ": 243
   },
   "events_by_category": {
-    "budget_funding": 447,
-    "governance_deployment": 758,
-    "policy_mission": 203,
-    "regulation_ethics": 218,
+    "budget_funding": 452,
+    "partnership": 214,
+    "policy_mission": 205,
+    "statement_intent": 272,
+    "governance_deployment": 764,
     "institution": 242,
-    "statement_intent": 271,
-    "partnership": 210,
+    "regulation_ethics": 218,
     "procurement": 54
   },
   "articles_by_classifier": {
-    "rules+semantic": 4679,
-    "semantic": 369
+    "rules+semantic": 4720,
+    "semantic": 374
   },
   "rejected_by_reason": {
-    "excluded_topic": 1207,
+    "excluded_topic": 1217,
     "before_2026-01-01": 440,
-    "not_ai": 52242,
-    "no_gov_signal": 5808,
-    "no_state": 4576,
-    "non_focus_state": 427,
-    "semantic_low": 452
+    "not_ai": 52791,
+    "no_gov_signal": 5882,
+    "no_state": 4604,
+    "non_focus_state": 430,
+    "semantic_low": 471
   },
   "events_date_unknown": 0,
-  "events_url_unresolved": 1603
+  "events_url_unresolved": 1615
 }
