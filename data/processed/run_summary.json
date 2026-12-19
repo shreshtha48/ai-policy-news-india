@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-18T06:00:00+00:00",
+  "generated_at": "2026-12-19T05:48:10+00:00",
   "since": "2026-01-01",
   "classifier": "rules+semantic",
-  "raw_records": 1592222,
+  "raw_records": 1611375,
   "raw_by_source": {
-    "gdelt": 53120,
-    "gnews": 4182,
-    "google_news_rss": 235907,
-    "newsapi": 836,
-    "newsdata": 4979,
-    "outlet_rss": 1284898,
-    "outlet_scrape": 8300
+    "gdelt": 53557,
+    "gnews": 4237,
+    "google_news_rss": 238966,
+    "newsapi": 847,
+    "newsdata": 5039,
+    "outlet_rss": 1300329,
+    "outlet_scrape": 8400
   },
-  "events": 2479,
-  "articles_kept": 5219,
-  "rejected": 68241,
+  "events": 2504,
+  "articles_kept": 5271,
+  "rejected": 68855,
   "events_by_state": {
-    "IN-KA": 502,
-    "IN-DL": 443,
-    "IN-MH": 408,
-    "IN-TG": 434,
-    "IN-GJ": 252,
-    "IN-CENTRAL": 176,
-    "IN-TN": 264
+    "IN-MH": 414,
+    "IN-CENTRAL": 178,
+    "IN-TN": 266,
+    "IN-KA": 504,
+    "IN-DL": 451,
+    "IN-TG": 439,
+    "IN-GJ": 252
   },
   "events_by_category": {
-    "governance_deployment": 781,
-    "procurement": 57,
-    "regulation_ethics": 221,
+    "regulation_ethics": 227,
+    "policy_mission": 212,
+    "partnership": 229,
+    "budget_funding": 460,
+    "governance_deployment": 787,
+    "procurement": 58,
     "institution": 253,
-    "statement_intent": 278,
-    "budget_funding": 457,
-    "partnership": 225,
-    "policy_mission": 207
+    "statement_intent": 278
   },
   "articles_by_classifier": {
-    "rules+semantic": 4834,
-    "semantic": 385
+    "rules+semantic": 4880,
+    "semantic": 391
   },
   "rejected_by_reason": {
-    "excluded_topic": 1282,
+    "excluded_topic": 1291,
     "before_2026-01-01": 440,
-    "not_ai": 54796,
-    "no_gov_signal": 6067,
-    "no_state": 4731,
-    "non_focus_state": 436,
-    "semantic_low": 489
+    "not_ai": 55317,
+    "no_gov_signal": 6117,
+    "no_state": 4760,
+    "non_focus_state": 437,
+    "semantic_low": 493
   },
   "events_date_unknown": 0,
-  "events_url_unresolved": 1649
+  "events_url_unresolved": 1667
 }
