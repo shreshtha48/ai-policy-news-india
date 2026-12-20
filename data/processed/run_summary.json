@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-19T05:48:10+00:00",
+  "generated_at": "2026-12-20T05:43:53+00:00",
   "since": "2026-01-01",
   "classifier": "rules+semantic",
-  "raw_records": 1611375,
+  "raw_records": 1630703,
   "raw_by_source": {
-    "gdelt": 53557,
-    "gnews": 4237,
-    "google_news_rss": 238966,
-    "newsapi": 847,
-    "newsdata": 5039,
-    "outlet_rss": 1300329,
-    "outlet_scrape": 8400
+    "gdelt": 54115,
+    "gnews": 4292,
+    "google_news_rss": 242079,
+    "newsapi": 858,
+    "newsdata": 5099,
+    "outlet_rss": 1315760,
+    "outlet_scrape": 8500
   },
-  "events": 2504,
-  "articles_kept": 5271,
-  "rejected": 68855,
+  "events": 2514,
+  "articles_kept": 5290,
+  "rejected": 69401,
   "events_by_state": {
-    "IN-MH": 414,
-    "IN-CENTRAL": 178,
+    "IN-KA": 506,
+    "IN-MH": 417,
+    "IN-DL": 452,
+    "IN-TG": 442,
+    "IN-CENTRAL": 179,
     "IN-TN": 266,
-    "IN-KA": 504,
-    "IN-DL": 451,
-    "IN-TG": 439,
     "IN-GJ": 252
   },
   "events_by_category": {
-    "regulation_ethics": 227,
-    "policy_mission": 212,
+    "regulation_ethics": 229,
+    "governance_deployment": 790,
+    "institution": 254,
+    "policy_mission": 214,
+    "budget_funding": 463,
     "partnership": 229,
-    "budget_funding": 460,
-    "governance_deployment": 787,
     "procurement": 58,
-    "institution": 253,
-    "statement_intent": 278
+    "statement_intent": 277
   },
   "articles_by_classifier": {
-    "rules+semantic": 4880,
-    "semantic": 391
+    "rules+semantic": 4898,
+    "semantic": 392
   },
   "rejected_by_reason": {
-    "excluded_topic": 1291,
+    "excluded_topic": 1298,
     "before_2026-01-01": 440,
-    "not_ai": 55317,
-    "no_gov_signal": 6117,
-    "no_state": 4760,
-    "non_focus_state": 437,
-    "semantic_low": 493
+    "not_ai": 55788,
+    "no_gov_signal": 6154,
+    "no_state": 4783,
+    "non_focus_state": 441,
+    "semantic_low": 497
   },
   "events_date_unknown": 0,
-  "events_url_unresolved": 1667
+  "events_url_unresolved": 1670
 }
