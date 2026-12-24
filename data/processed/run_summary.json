@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-23T06:42:36+00:00",
+  "generated_at": "2026-12-24T06:46:09+00:00",
   "since": "2026-01-01",
   "classifier": "rules+semantic",
-  "raw_records": 1688311,
+  "raw_records": 1707664,
   "raw_by_source": {
-    "gdelt": 55672,
-    "gnews": 4459,
-    "google_news_rss": 251176,
-    "newsapi": 894,
-    "newsdata": 5279,
-    "outlet_rss": 1362031,
+    "gdelt": 56407,
+    "gnews": 4515,
+    "google_news_rss": 254234,
+    "newsapi": 907,
+    "newsdata": 5339,
+    "outlet_rss": 1377462,
     "outlet_scrape": 8800
   },
-  "events": 2559,
-  "articles_kept": 5369,
-  "rejected": 70933,
+  "events": 2570,
+  "articles_kept": 5390,
+  "rejected": 71479,
   "events_by_state": {
-    "IN-TG": 450,
-    "IN-CENTRAL": 181,
+    "IN-TG": 451,
+    "IN-KA": 518,
+    "IN-MH": 429,
+    "IN-CENTRAL": 183,
     "IN-GJ": 257,
-    "IN-DL": 461,
-    "IN-TN": 270,
-    "IN-MH": 427,
-    "IN-KA": 513
+    "IN-DL": 462,
+    "IN-TN": 270
   },
   "events_by_category": {
-    "governance_deployment": 802,
-    "policy_mission": 221,
+    "partnership": 231,
+    "governance_deployment": 806,
+    "policy_mission": 222,
+    "statement_intent": 285,
+    "institution": 259,
+    "procurement": 61,
     "budget_funding": 474,
-    "statement_intent": 282,
-    "regulation_ethics": 233,
-    "procurement": 60,
-    "institution": 257,
-    "partnership": 230
+    "regulation_ethics": 232
   },
   "articles_by_classifier": {
-    "rules+semantic": 4972,
-    "semantic": 397
+    "rules+semantic": 4991,
+    "semantic": 399
   },
   "rejected_by_reason": {
-    "excluded_topic": 1342,
+    "excluded_topic": 1352,
     "before_2026-01-01": 440,
-    "not_ai": 57049,
-    "no_gov_signal": 6285,
-    "no_state": 4858,
-    "non_focus_state": 449,
-    "semantic_low": 510
+    "not_ai": 57529,
+    "no_gov_signal": 6314,
+    "no_state": 4881,
+    "non_focus_state": 452,
+    "semantic_low": 511
   },
   "events_date_unknown": 0,
-  "events_url_unresolved": 1690
+  "events_url_unresolved": 1695
 }
