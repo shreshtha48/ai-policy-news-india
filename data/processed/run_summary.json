@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-25T06:56:50+00:00",
+  "generated_at": "2026-12-26T06:40:59+00:00",
   "since": "2026-01-01",
   "classifier": "rules+semantic",
-  "raw_records": 1727067,
+  "raw_records": 1746210,
   "raw_by_source": {
-    "gdelt": 56984,
-    "gnews": 4569,
-    "google_news_rss": 257413,
-    "newsapi": 920,
-    "newsdata": 5399,
-    "outlet_rss": 1392882,
-    "outlet_scrape": 8900
+    "gdelt": 57511,
+    "gnews": 4622,
+    "google_news_rss": 260372,
+    "newsapi": 933,
+    "newsdata": 5459,
+    "outlet_rss": 1408313,
+    "outlet_scrape": 9000
   },
-  "events": 2577,
-  "articles_kept": 5426,
-  "rejected": 72009,
+  "events": 2584,
+  "articles_kept": 5438,
+  "rejected": 72416,
   "events_by_state": {
+    "IN-GJ": 260,
     "IN-MH": 430,
+    "IN-KA": 519,
+    "IN-DL": 467,
     "IN-TG": 452,
     "IN-TN": 271,
-    "IN-CENTRAL": 185,
-    "IN-KA": 518,
-    "IN-DL": 464,
-    "IN-GJ": 257
+    "IN-CENTRAL": 185
   },
   "events_by_category": {
-    "governance_deployment": 809,
+    "statement_intent": 286,
+    "governance_deployment": 811,
+    "regulation_ethics": 235,
+    "institution": 259,
+    "policy_mission": 225,
     "partnership": 231,
-    "regulation_ethics": 234,
     "budget_funding": 476,
-    "statement_intent": 284,
-    "policy_mission": 224,
-    "institution": 258,
     "procurement": 61
   },
   "articles_by_classifier": {
-    "rules+semantic": 5024,
+    "rules+semantic": 5036,
     "semantic": 402
   },
   "rejected_by_reason": {
-    "excluded_topic": 1359,
+    "excluded_topic": 1367,
     "before_2026-01-01": 440,
-    "not_ai": 57965,
-    "no_gov_signal": 6355,
-    "no_state": 4923,
-    "non_focus_state": 455,
-    "semantic_low": 512
+    "not_ai": 58315,
+    "no_gov_signal": 6379,
+    "no_state": 4945,
+    "non_focus_state": 456,
+    "semantic_low": 514
   },
   "events_date_unknown": 0,
   "events_url_unresolved": 1695
