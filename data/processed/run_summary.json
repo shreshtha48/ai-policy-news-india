@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-31T07:22:31+00:00",
+  "generated_at": "2027-01-01T07:43:26+00:00",
   "since": "2026-01-01",
   "classifier": "rules+semantic",
-  "raw_records": 1842331,
+  "raw_records": 1861828,
   "raw_by_source": {
-    "gdelt": 59294,
-    "gnews": 4881,
-    "google_news_rss": 276441,
-    "newsapi": 988,
-    "newsdata": 5759,
-    "outlet_rss": 1485468,
-    "outlet_scrape": 9500
+    "gdelt": 59743,
+    "gnews": 4931,
+    "google_news_rss": 279850,
+    "newsapi": 997,
+    "newsdata": 5819,
+    "outlet_rss": 1500888,
+    "outlet_scrape": 9600
   },
-  "events": 2636,
-  "articles_kept": 5541,
-  "rejected": 75206,
+  "events": 2644,
+  "articles_kept": 5554,
+  "rejected": 75762,
   "events_by_state": {
-    "IN-KA": 531,
-    "IN-TG": 463,
+    "IN-CENTRAL": 192,
+    "IN-KA": 532,
+    "IN-TG": 467,
+    "IN-MH": 436,
     "IN-DL": 479,
-    "IN-CENTRAL": 191,
-    "IN-GJ": 262,
-    "IN-TN": 275,
-    "IN-MH": 435
+    "IN-GJ": 263,
+    "IN-TN": 275
   },
   "events_by_category": {
+    "institution": 264,
     "governance_deployment": 827,
-    "statement_intent": 292,
-    "institution": 263,
-    "regulation_ethics": 245,
+    "statement_intent": 294,
+    "partnership": 237,
+    "regulation_ethics": 247,
+    "procurement": 64,
     "policy_mission": 229,
-    "budget_funding": 482,
-    "partnership": 235,
-    "procurement": 63
+    "budget_funding": 482
   },
   "articles_by_classifier": {
-    "rules+semantic": 5133,
-    "semantic": 408
+    "rules+semantic": 5143,
+    "semantic": 411
   },
   "rejected_by_reason": {
-    "excluded_topic": 1399,
+    "excluded_topic": 1403,
     "before_2026-01-01": 440,
-    "not_ai": 60528,
-    "no_gov_signal": 6704,
-    "no_state": 5145,
-    "non_focus_state": 467,
-    "semantic_low": 523
+    "not_ai": 61026,
+    "no_gov_signal": 6730,
+    "no_state": 5170,
+    "non_focus_state": 468,
+    "semantic_low": 525
   },
   "events_date_unknown": 0,
-  "events_url_unresolved": 1721
+  "events_url_unresolved": 1726
 }
